@@ -7,8 +7,8 @@
 #define BASE 0
 #define NUM  1   // hold Backspace
 #define NAV  2   // hold Space
-#define ADJ  3   // hold Backspace + Space
-#define GAME 4   // toggle: ADJ + ; key. Press ; to leave
+#define ADJ  3   // hold Backspace + Space, or Backspace + outer left thumb
+#define GAME 4   // ADJ + middle left thumb to enter. In game: hold middle thumb, tap outer thumb to leave
 #define GNUM 5   // hold middle left thumb while in GAME
 
 // Clipboard / undo modifier. LG = Cmd (macOS). Change to LC for Windows / Linux.
@@ -91,7 +91,7 @@
                 &kp N1     &kp N2    &kp N3    &kp N4    &kp N5       &kp N6     &kp N7     &kp N8     &kp N9     &kp N0
                 &kp EXCL   &kp AT    &kp HASH  &kp DLLR  &kp PRCNT    &kp CARET  &kp AMPS   &kp ASTRK  &kp LPAR   &kp RPAR
                 &kp UNDER  &kp PLUS  &kp LBRC  &kp RBRC  &kp PIPE     &kp MINUS  &kp EQUAL  &kp LBKT   &kp RBKT   &kp BSLH
-                                     &trans    &trans    &trans       &trans     &trans     &trans
+                                     &mo ADJ   &trans    &trans       &trans     &trans     &trans
             >;
         };
 
@@ -112,7 +112,7 @@
                 &kp F1          &kp F2          &kp F3          &kp F4          &kp F5           &kp F6       &kp F7          &kp F8   &kp F9   &kp F10
                 &rgb_ug RGB_TOG &rgb_ug RGB_EFF &rgb_ug RGB_HUI &rgb_ug RGB_BRI &rgb_ug RGB_BRD  &kp F11      &kp F12         &none    &none    &tog GAME
                 &bt BT_SEL 0    &bt BT_SEL 1    &bt BT_SEL 2    &bt BT_CLR      &bootloader      &bootloader  &out OUT_TOG    &none    &none    &none
-                                                &trans          &trans          &trans           &trans       &trans          &trans
+                                                &trans          &tog GAME       &trans           &trans       &trans          &trans
             >;
         };
 
@@ -134,7 +134,7 @@
                 &kp ESC  &kp N1  &kp N2  &kp N3  &kp N4      &trans  &trans  &trans  &trans  &trans
                 &trans   &kp N5  &kp T   &kp G   &kp B       &trans  &trans  &trans  &trans  &trans
                 &trans   &kp N6  &kp N7  &kp I   &kp M       &trans  &trans  &trans  &trans  &trans
-                                 &trans  &trans  &trans      &trans  &trans  &trans
+                                 &to BASE  &trans  &kp ENTER    &trans  &trans  &trans
             >;
         };
     };
