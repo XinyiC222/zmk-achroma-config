@@ -34,3 +34,8 @@
 &default_transform {
     col-offset = <5>;
 };
+
+// Rows 2 and 3 use P0.10 / P0.09, which are NFC pins unless released for GPIO use.
+&uicr {
+    nfct-pins-as-gpios;
+};
