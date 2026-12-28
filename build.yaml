@@ -1,9 +1,16 @@
 include:
   - board: nice_nano
     shield: achroma_left
-
+ 
   - board: nice_nano
     shield: achroma_right
-
+ 
   - board: nice_nano
     shield: settings_reset
+ 
+  # Temporary: right half as a standalone USB keyboard. Delete after testing.
+  - board: nice_nano
+    shield: achroma_right
+    cmake-args: -DCONFIG_ZMK_SPLIT=n
+    artifact-name: right_usb_test
+ 
