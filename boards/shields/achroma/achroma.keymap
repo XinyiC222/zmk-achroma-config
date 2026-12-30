@@ -150,13 +150,14 @@
             >;
         };
 
-        // Left hand only: S = on/off, D = color, F = effect, R / V = brighter / dimmer, G = game.
+        // Left hand only: S = on/off, D = color, F = effect, R / V = brighter / dimmer, G = game,
+        // W = color, X = white.
         rgb_layer {
             display-name = "RGB";
             bindings = <
-                &trans  &none           &none            &rgb_ug RGB_BRI  &none       &none  &none  &none  &none  &none
+                &trans  &rgb_ug RGB_SAI &none            &rgb_ug RGB_BRI  &none       &none  &none  &none  &none  &none
                 &none   &rgb_ug RGB_TOG &rgb_ug RGB_HUI  &rgb_ug RGB_EFF  &tog GAME   &none  &none  &none  &none  &none
-                &none   &none           &none            &rgb_ug RGB_BRD  &none       &none  &none  &none  &none  &none
+                &none   &rgb_ug RGB_SAD &none            &rgb_ug RGB_BRD  &none       &none  &none  &none  &none  &none
                                         &trans           &trans           &trans      &trans &trans &trans
             >;
         };
